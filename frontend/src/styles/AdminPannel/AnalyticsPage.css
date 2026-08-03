@@ -1,0 +1,207 @@
+/* AnalyticsPage.css */
+
+/* Container */
+.analytics-page-container {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    /* High-quality modern background with overlay */
+    /* New background image as requested */
+    background-image: linear-gradient(rgba(249, 250, 251, 0.92), rgba(249, 250, 251, 0.92)), url('https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: system-ui, -apple-system, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* (Navbar styles removed — now using shared AdminNavbar.css) */
+
+
+/* Main Content */
+.analytics-content {
+    width: 100%;
+    margin: 30px 0;
+    padding: 0 60px;
+    box-sizing: border-box;
+    max-width: 100%;
+    align-self: flex-start;
+}
+
+.analytics-header {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.analytics-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.dashboard-section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #374151;
+    margin: 0 0 4px 0;
+}
+
+.dashboard-section-subtitle {
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 24px;
+}
+
+/* Stats Cards Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.stats-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px 24px;
+    /* Slightly reduced top/bottom padding */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 200px;
+    /* Increased height further to strictly prevent overflow */
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid rgba(229, 231, 235, 0.5);
+    box-sizing: border-box;
+    /* Ensure proper sizing */
+}
+
+.stats-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.stats-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.stats-icon-purple {
+    background-color: #FDF5F2;
+    color: #D4745E;
+}
+
+.stats-icon-blue {
+    background-color: #FDF5F2;
+    color: #D4745E;
+}
+
+.stats-icon-green {
+    background-color: #DCFCE7;
+    color: #16A34A;
+}
+
+.stats-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.stats-label {
+    font-size: 13px;
+    color: #6B7280;
+    font-weight: 500;
+}
+
+.stats-trend {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.text-success {
+    color: #16A34A;
+}
+
+.text-neutral {
+    color: #6B7280;
+}
+
+/* Charts Grid */
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.chart-card {
+    background: white;
+    border-radius: 16px;
+    /* Increased border radius */
+    padding: 28px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(229, 231, 235, 0.5);
+}
+
+.chart-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 24px;
+}
+
+.chart-placeholder {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-bottom: 1px solid #E5E7EB;
+    position: relative;
+}
+
+.chart-bar {
+    width: 8%;
+    background-color: #D4745E;
+    opacity: 0.7;
+    border-radius: 4px 4px 0 0;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.chart-bar:hover {
+    opacity: 1;
+    transform: scaleX(1.1);
+}
+
+.chart-x-axis {
+    position: absolute;
+    bottom: -25px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.chart-label {
+    font-size: 11px;
+    color: #9CA3AF;
+}
